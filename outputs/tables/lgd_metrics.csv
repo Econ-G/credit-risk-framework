@@ -1,0 +1,8 @@
+metric,value
+n_defaulted,511.0
+mean_observed_LGD,0.36804951076320935
+fraclogit_MAE,0.11833944599076805
+fraclogit_RMSE,0.15425927242739376
+fraclogit_bias,0.02004400375281819
+segmented_MAE,0.12461332161015018
+segmented_RMSE,0.16116287908705126

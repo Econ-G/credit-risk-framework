@@ -1,0 +1,19 @@
+section,metric,value
+PD,AUC (train),0.8468
+PD,AUC (test),0.8188
+PD,KS (test),0.5102
+PD,HL chi2,21.597
+PD,HL p-value,0.0057
+PD,PSI (train/test),0.0044
+PD,GBM challenger AUC,0.7936
+PD,GBM challenger KS,0.4678
+LGD,fraclogit MAE,0.118339445990768
+LGD,fraclogit RMSE,0.1542592724273937
+LGD,segmented MAE,0.1246133216101501
+EAD,MAE ($M),5.318920661774821
+EAD,MAPE (%),11.250518850277174
+Portfolio,EL ($Bn),11.83869859988063
+Portfolio,EL (bps of EAD),44.54435746646861
+Portfolio,99% VaR ($Bn),45.44047901667264
+Portfolio,99.9% VaR ($Bn),69.04903599885128
+Portfolio,UL 99.9% (bps),215.13582567141168

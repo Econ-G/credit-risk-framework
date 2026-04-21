@@ -1,0 +1,16 @@
+collateral_type,seniority,lgd_seg,n
+Cash,Senior Secured,0.009182608695652171,23
+Cash,Senior Unsecured,0.07226470588235294,17
+Cash,Subordinated,0.236275,4
+Equipment,Senior Secured,0.3173263157894737,38
+Equipment,Senior Unsecured,0.4427391304347826,23
+Equipment,Subordinated,0.49025714285714284,7
+Real Estate,Senior Secured,0.11827941176470587,34
+Real Estate,Senior Unsecured,0.18714000000000003,20
+Real Estate,Subordinated,0.36833333333333335,3
+Receivables,Senior Secured,0.36259142857142856,35
+Receivables,Senior Unsecured,0.5281,20
+Receivables,Subordinated,0.4493333333333333,3
+Unsecured,Senior Secured,0.5118573333333333,75
+Unsecured,Senior Unsecured,0.5937955555555555,45
+Unsecured,Subordinated,0.87417,10

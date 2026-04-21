@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Intermediate parquet stages (regenerated from src/01…07 in order)
+data/portfolio_with_pd.parquet
+data/portfolio_with_pd_lgd.parquet
+data/portfolio_with_all_params.parquet
+
+.DS_Store
+Thumbs.db
